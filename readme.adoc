@@ -1,4 +1,4 @@
-= Compass
+= Toposcope
 
 Takes an origin GPS coordinate, finds the points of interest (hills) within a radius of it,
 and works out the bearing (degrees from true north) and distance (metres) from the origin to each.
